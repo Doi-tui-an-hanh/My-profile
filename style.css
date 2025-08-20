@@ -1,0 +1,211 @@
+/* Thiết lập chung */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background-color: #2c3e50; /* Màu nền tối */
+    color: #ecf0f1; /* Chữ màu sáng */
+    padding: 40px 0;
+    text-align: center;
+}
+
+header .profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #3498db; /* Viền ảnh nổi bật */
+    margin-bottom: 15px;
+}
+
+header h1 {
+    margin: 10px 0 5px;
+    font-size: 2.8em;
+}
+
+header .tagline {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+/* Các Section */
+section {
+    padding: 40px 0;
+    border-bottom: 1px solid #eee;
+    background-color: #fff;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+h2 {
+    text-align: center;
+    color: #3498db; /* Màu tiêu đề */
+    font-size: 2.2em;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    width: 60px;
+    height: 3px;
+    background-color: #3498db;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -10px;
+    border-radius: 2px;
+}
+
+/* Kỹ Năng */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skills-grid span {
+    background-color: #e0f2f7; /* Nền nhẹ nhàng cho kỹ năng */
+    color: #2980b9;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.95em;
+    border: 1px solid #b3e0ed;
+    transition: all 0.3s ease;
+}
+
+.skills-grid span:hover {
+    background-color: #2980b9;
+    color: #fff;
+    transform: translateY(-3px);
+}
+
+/* Kinh Nghiệm & Dự Án */
+.job-item, .project-item {
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 4px solid #3498db; /* Đường kẻ dọc nổi bật */
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+.job-item h3, .project-item h3 {
+    margin-top: 0;
+    color: #2c3e50;
+    font-size: 1.4em;
+}
+
+.job-item .duration, .project-item .tech-stack {
+    font-style: italic;
+    color: #7f8c8d;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.project-item a {
+    text-decoration: none;
+    color: #3498db;
+    transition: color 0.3s ease;
+}
+
+.project-item a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    padding: 0;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Liên Hệ */
+.contact-links {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.contact-button {
+    display: inline-block;
+    background-color: #3498db;
+    color: #fff;
+    padding: 12px 25px;
+    margin: 0 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: #2980b9;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    header .tagline {
+        font-size: 1em;
+    }
+
+    section {
+        padding: 25px 0;
+    }
+
+    h2 {
+        font-size: 1.8em;
+    }
+
+    .contact-button {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+    }
+}
+.b7{
+    max-width: 100px;
+}
+.b3{
+    max-width: 100px;
+}
+.b2{
+    max-width: 100px;
+}
+
